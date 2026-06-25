@@ -1,0 +1,2 @@
+accuracy,precision,recall,f1,class_0_precision,class_0_recall,class_0_f1,class_0_support,class_1_precision,class_1_recall,class_1_f1,class_1_support,macro_avg_precision,macro_avg_recall,macro_avg_f1,weighted_avg_precision,weighted_avg_recall,weighted_avg_f1
+1.0,1.0,1.0,1.0,1.0,1.0,1.0,1311276.0,1.0,1.0,1.0,119035.0,1.0,1.0,1.0,1.0,1.0,1.0

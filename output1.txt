@@ -1,0 +1,60 @@
+开始分析BGL-500MB数据集...
+读取日志文件...
+
+分析正常日志...
+
+=== 正常日志信息分析 ===
+总日志数: 3278189
+信息平均长度: 55.39 字符
+信息平均单词数: 7.34
+最短信息: 15 字符
+最长信息: 653 字符
+
+检测到的异常数量: 178661
+  字符重复: 152614 条
+  过长数字序列: 25513 条
+  单词重复: 534 条
+
+分析异常日志...
+
+=== 异常日志信息分析 ===
+总日志数: 297587
+信息平均长度: 53.55 字符
+信息平均单词数: 8.52
+最短信息: 29 字符
+最长信息: 145 字符
+
+检测到的异常数量: 1632
+  过长数字序列: 1379 条
+  字符重复: 248 条
+  单词重复: 5 条
+正常日志异常已保存到: data/BGL-500MB/normal_log_anomalies.csv
+异常日志异常已保存到: data/BGL-500MB/error_log_anomalies.csv
+
+正常日志中的异常示例 (前5条):
+  1. 索引11803: 字符重复: ['2']
+     信息: RAS KERNEL INFO generating core.2222...
+  2. 索引12355: 字符重复: ['3']
+     信息: RAS KERNEL INFO generating core.3333...
+  3. 索引17775: 字符重复: ['2']
+     信息: RAS KERNEL INFO generating core.2222...
+  4. 索引17982: 字符重复: ['1']
+     信息: RAS KERNEL INFO generating core.1111...
+  5. 索引18812: 字符重复: ['3']
+     信息: RAS KERNEL INFO generating core.3333...
+
+异常日志中的异常示例 (前5条):
+  1. 索引165: 字符重复: ['3']
+     信息: RAS APP FATAL ciod: failed to read message prefix on control stream (CioStream socket to 172.16.96.1...
+  2. 索引166: 字符重复: ['3']
+     信息: RAS APP FATAL ciod: failed to read message prefix on control stream (CioStream socket to 172.16.96.1...
+  3. 索引173: 字符重复: ['3']
+     信息: RAS APP FATAL ciod: failed to read message prefix on control stream (CioStream socket to 172.16.96.1...
+  4. 索引195: 字符重复: ['3']
+     信息: RAS APP FATAL ciod: failed to read message prefix on control stream (CioStream socket to 172.16.96.1...
+  5. 索引196: 字符重复: ['3']
+     信息: RAS APP FATAL ciod: failed to read message prefix on control stream (CioStream socket to 172.16.96.1...
+
+生成可视化图表...
+
+分析完成!
